@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profissional</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    
+    <script>
+        tailwind.config = {
+            
+            darkMode: 'class', 
+            theme: {
+                extend: {
+                    colors: {
+                        
+                        'primary': '#4F46E5', 
+                        'secondary': '#10B981', 
+                        
+                        
+                        'bg-light': '#F9FAFB',
+                        'text-dark': '#1F2937', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s; 
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%;
+            height: 3px;
+            background-color: #4F46E5;
+            border-radius: 9999px;
+        }
+        
+        .stars .filled {
+            color: #FFC107; 
+        }
+        .stars .star {
+            font-size: 1.5rem;
+            transition: transform 0.2s;
+        }
+        .stars .star:hover {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+            
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .dark .portfolio-card:hover {
+             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+        }
+        
+    </style>
+</head>
+<body class="bg-bg-light text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+    
+   
+    <header class="sticky top-0 z-50 bg-bg-light/95 dark:bg-gray-900/95 backdrop-blur-sm shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
+            <a href="#" class="text-3xl font-extrabold text-primary hover:text-secondary transition duration-300">PORTFÓLIO</a>
+            
+            <div class="flex space-x-6 items-center">
+                <nav class="space-x-6">
+                    
+                    <a href="#about" class="text-gray-700 dark:text-gray-100 hover:text-primary transition duration-300 font-medium">Sobre</a>
+                    <a href="#skills" class="text-gray-700 dark:text-gray-100 hover:text-primary transition duration-300 font-medium">Habilidades</a>
+                    <a href="#portfolio" class="text-gray-700 dark:text-gray-100 hover:text-primary transition duration-300 font-medium">Portfólio</a>
+                    <a href="#contact" class="text-gray-700 dark:text-gray-100 hover:text-primary transition duration-300 font-medium">Contato</a>
+                </nav>
+
+                
+                <button id="theme-toggle" aria-label="Alternar Tema" 
+                        class="p-2 rounded-full text-gray-700 dark:text-gray-100 bg-gray-200 dark:bg-gray-800 hover:ring-2 ring-primary transition duration-300">
+                    
+                    <i data-lucide="sun" class="w-6 h-6 theme-icon" id="sun-icon"></i>
+                    
+                    <i data-lucide="moon" class="w-6 h-6 theme-icon hidden" id="moon-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    
+    <section id="about" class="py-16 md:py-24 bg-bg-light dark:bg-gray-900">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-center gap-12">
+            <div class="md:w-1/3 flex justify-center">
+               
+            <div class="md:w-1/3 flex justify-center order-1 md:order-2">
+                
+                <div class="w-48 h-48 sm:w-64 sm:h-64 bg-gray-200 dark:bg-gray-800 rounded-full shadow-xl p-2 ring-4 ring-primary ring-offset-2 ring-offset-bg-light dark:ring-offset-gray-900">
+                    
+                    
+                    <img src="./imagem/20251022_163530.jpg" 
+                         alt="Foto de Perfil de RWM" 
+                         class="w-full h-full object-cover rounded-full">
+                    
+                </div>
+            </div>
+            </div>
+            <div class="md:w-2/3 text-center md:text-left">
+                <span class="text-xl text-secondary font-semibold uppercase tracking-wider block mb-2">Desenvolvedor Web Full-Stack</span>
+                <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4 text-text-dark dark:text-gray-100">
+                    Olá, eu sou <span class="text-primary">Arthur Cunha </span>.
+                </h2>
+                
+                <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 max-w-xl mx-auto md:mx-0">
+                    Eu sou um desenvolvedor web apaixonado, com experiência na criação de websites e aplicações modernos e responsivos. 
+                    Especializado em interfaces amigáveis (Front-end) e soluções web robustas (Back-end), meu objetivo é entregar projetos de alta qualidade.
+                </p>
+                <a href="#portfolio" class="inline-block px-8 py-3 bg-primary text-white font-bold rounded-xl shadow-lg hover:bg-indigo-600 transition duration-300 transform hover:scale-105">
+                    Ver Portfólio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="skills" class="py-16 md:py-24 bg-gray-100 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="section-title text-3xl font-bold mx-auto text-text-dark dark:text-gray-100">HABILIDADES</h2>
+            <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-8">
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-primary transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-primary">HTML</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-secondary transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-secondary">CSS</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-yellow-500 transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-yellow-500">JavaScript</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-red-500 transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-red-500">JAVA</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-blue-500 transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-blue-500">Python</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 bg-white dark:bg-gray-900 rounded-xl shadow-xl border-t-4 border-cyan-500 transform hover:scale-105 transition duration-300">
+                    <h3 class="skill-name text-xl font-semibold mb-3 text-cyan-500">DART</h3>
+                    <div class="stars flex justify-center text-2xl space-x-1">
+                        <span class="star filled">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                        <span class="star text-gray-300 dark:text-gray-600">★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="portfolio" class="py-16 md:py-24 bg-bg-light dark:bg-gray-900">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="section-title text-3xl font-bold mx-auto text-text-dark dark:text-gray-100">PORTFÓLIO</h2>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                
+                <div class="portfolio-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden transition duration-300">
+                    
+                    <div class="portfolio-image h-48">
+                        <img src="./imagem/Captura de tela 2025-11-16 200405.png" 
+                             alt="Imagem do projeto Sistema da Polícia" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="portfolio-title text-2xl font-semibold mb-2 text-primary">Sistema da Policia</h3>
+                        <a href="file:///C:/Users/Arthur/OneDrive/%C3%81rea%20de%20Trabalho/site%20da%20policia%20(ROP/index.html" class="mt-4 inline-block text-secondary hover:text-green-600 dark:hover:text-green-400 font-medium">Ver Detalhes &rarr;</a>
+                    </div>
+                </div>
+                
+                
+                <div class="portfolio-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden transition duration-300">
+                    
+                    <div class="portfolio-image h-48">
+                        <img src="./imagem/Captura de tela 2025-11-16 200335.png" 
+                             alt="Imagem do projeto de Jornalismo" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="portfolio-title text-2xl font-semibold mb-2 text-primary">Jornalismo</h3>
+                        <a href="file:///C:/Users/Arthur/OneDrive/%C3%81rea%20de%20Trabalho/trabalhosde%20jonalismo1%20original%20top%20do%20tops/trabalhosde%20jonalismo1%20original%20top%20do%20tops/trabalhosde%20jonalismo1/trabalhosde%20jonalismo1/trabalhosde%20jonalismo/telainicial.html" class="mt-4 inline-block text-secondary hover:text-green-600 dark:hover:text-green-400 font-medium">Ver Detalhes &rarr;</a>
+                    </div>
+                </div>
+                
+                
+                <div class="portfolio-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden transition duration-300">
+                    
+                    <div class="portfolio-image h-48">
+                        <img src="./imagem/Captura de tela 2025-11-16 212625.png" 
+                             alt="Imagem do projeto Lâmpada (Controle de Luz)" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="portfolio-title text-2xl font-semibold mb-2 text-primary">Lâmpada</h3>
+                        <a href="file:///C:/Users/Arthur/Downloads/L%C3%A2mpada%20-%20Atividade%20(1)/L%C3%A2mpada%20-%20Atividade/Lampada%20-%20Atividade/index.html" class="mt-4 inline-block text-secondary hover:text-green-600 dark:hover:text-green-400 font-medium">Ver Detalhes &rarr;</a>
+                    </div>
+                </div>
+                
+                
+                <div class="portfolio-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden transition duration-300">
+                    
+                    <div class="portfolio-image h-48">
+                        <img src="./imagem/Captura de tela 2025-11-16 205908.png" 
+                             alt="Imagem do projeto Seleção de Carros" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="portfolio-title text-2xl font-semibold mb-2 text-primary">Projeto seleção de carros</h3>
+                        <a href="file:///C:/Users/Arthur/OneDrive/%C3%81rea%20de%20Trabalho/atividade%201/index.html" class="mt-4 inline-block text-secondary hover:text-green-600 dark:hover:text-green-400 font-medium">Ver Detalhes &rarr;</a>
+                    </div>
+                </div>
+                
+                
+                <div class="portfolio-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden transition duration-300">
+                    
+                    <div class="portfolio-image h-48">
+                        <img src="./imagem/Captura de tela 2025-11-16 210137.png" 
+                             alt="Imagem do projeto Calculadora" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="portfolio-title text-2xl font-semibold mb-2 text-primary">Projeto calculadora</h3>
+                        <a href="file:///C:/Users/Arthur/OneDrive/%C3%81rea%20de%20Trabalho/atividade%202/atividade%202/index.html" class="mt-4 inline-block text-secondary hover:text-green-600 dark:hover:text-green-400 font-medium">Ver Detalhes &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="py-16 md:py-24 bg-gray-100 dark:bg-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-3xl font-bold mx-auto text-center text-text-dark dark:text-gray-100">CONTATO</h2>
+            
+            <div class="mt-12 flex flex-col lg:flex-row gap-12 max-w-4xl mx-auto bg-white dark:bg-gray-900 p-8 rounded-xl shadow-2xl">
+                
+                
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6 text-primary">Mande uma Mensagem</h3>
+                    <form class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name" class="block text-sm font-medium text-gray-600 dark:text-gray-300 mb-1">Nome</label>
+                           
+                            <input type="text" id="name" name="name" required 
+                                class="w-full px-4 py-3 bg-gray-200 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 transition duration-200">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="block text-sm font-medium text-gray-600 dark:text-gray-300 mb-1">Email</label>
+                            
+                            <input type="email" id="email" name="email" required 
+                                class="w-full px-4 py-3 bg-gray-200 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 transition duration-200">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="block text-sm font-medium text-gray-600 dark:text-gray-300 mb-1">Mensagem</label>
+                            
+                            <textarea id="message" name="message" rows="4" required 
+                                class="w-full px-4 py-3 bg-gray-200 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 transition duration-200"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn w-full px-6 py-3 bg-secondary text-white dark:text-gray-900 font-bold rounded-xl hover:bg-green-600 transition duration-300 transform hover:scale-[1.01]">
+                            ENVIAR
+                        </button>
+                    </form>
+                    <p id="form-message" class="mt-4 text-center font-medium"></p>
+                </div>
+
+                
+                <div class="lg:w-1/2 space-y-8">
+                   
+                    <div class="info-box p-6 bg-gray-200 dark:bg-gray-800 rounded-xl">
+                        <h3 class="text-xl font-semibold mb-4 text-secondary">Informações de Contato</h3>
+                        
+                        
+                        <div class="flex items-center mb-4">
+                            <span class="mr-3 text-2xl text-primary">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
+                            </span> 
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Email Profissional</p>
+                                <p class="text-gray-700 dark:text-gray-100 font-medium">arthurcunha.dev@email.com</p>
+                            </div>
+                        </div>
+
+                        
+                        <div class="flex items-start">
+                            <span class="mr-3 text-2xl text-primary">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </span> 
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Localização</p>
+                                <p class="text-700 dark:text-gray-100 font-medium">Universidade Tiradentes ,Aracaju, Sergipe, Brasil</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="map-box p-2 bg-gray-200 dark:bg-gray-800 rounded-xl shadow-inner">
+                         <h3 class="text-xl font-semibold mb-3 text-primary px-4">Onde me Encontrar</h3>
+                        <div class="relative overflow-hidden rounded-lg" style="padding-top: 56.25%;"> 
+                            
+                            
+                            <iframe 
+                                class="absolute top-0 left-0 w-full h-full border-0 rounded-lg shadow-lg"
+                                 src="https://maps.google.com/maps?q=Universidade%20Tiradentes%2C%20Aracaju%2C%20Sergipe%2C%20Brasil&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    
+                    <div class="social-links p-6 bg-gray-200 dark:bg-gray-800 rounded-xl">
+                       <h3 class="text-xl font-semibold mb-4 text-secondary">Mídias Sociais</h3>
+                       <div class="social-icons flex flex-wrap gap-4 justify-center sm:justify-start">
+                           
+                            
+                            <a href="https://www.facebook.com/arthur.jesus.7739" 
+                               class="bg-gray-300 dark:bg-gray-700 p-3 rounded-xl flex items-center justify-center hover:scale-105 transition duration-300 hover:bg-[#1877F2]">
+                                <i data-lucide="facebook" class="w-6 h-6 text-gray-700 dark:text-white"></i> 
+                            </a>
+                            
+                            <a href="#" 
+                               class="bg-gray-300 dark:bg-gray-700 p-3 rounded-xl flex items-center justify-center hover:scale-105 transition duration-300 hover:bg-[#1DA1F2]">
+                                <i data-lucide="twitter" class="w-6 h-6 text-gray-700 dark:text-white"></i> 
+                            </a>
+                            
+                            <a href="https://www.instagram.com/arthuroficial109/" 
+                               class="bg-gray-300 dark:bg-gray-700 p-3 rounded-xl flex items-center justify-center hover:scale-105 transition duration-300 hover:bg-[#E1306C]">
+                                <i data-lucide="instagram" class="w-6 h-6 text-gray-700 dark:text-white"></i> 
+                            </a>
+                            
+                            <a href="#" 
+                               class="bg-gray-300 dark:bg-gray-700 p-3 rounded-xl flex items-center justify-center hover:scale-105 transition duration-300 hover:bg-[#0A66C2]">
+                                <i data-lucide="linkedin" class="w-6 h-6 text-gray-700 dark:text-white"></i> 
+                            </a>
+                            
+                            <a href="https://github.com/Arthurjesus-fl" 
+                               class="bg-gray-300 dark:bg-gray-700 p-3 rounded-xl flex items-center justify-center hover:scale-105 transition duration-300 hover:bg-[#333]">
+                                <i data-lucide="github" class="w-6 h-6 text-gray-700 dark:text-white"></i> 
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-bg-light dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 dark:text-gray-400">
+            <p>&copy; 2025 ARTHUR CUNHA SANTOS DE JESUS</p>
+        </div>
+    </footer>
+
+    
+    <script>
+        
+        const html = document.documentElement;
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const sunIcon = document.getElementById('sun-icon');
+        const moonIcon = document.getElementById('moon-icon');
+
+    
+        function initializeTheme() {
+            
+            const storedTheme = localStorage.getItem('theme');
+            
+            
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+            if (storedTheme === 'dark' || (!storedTheme && prefersDark)) {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+
+            
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        }
+
+        
+        function setTheme(theme) {
+            if (theme === 'dark') {
+                html.classList.add('dark');
+                sunIcon.classList.add('hidden');
+                moonIcon.classList.remove('hidden');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                sunIcon.classList.remove('hidden');
+                moonIcon.classList.add('hidden');
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        function toggleTheme() {
+            if (html.classList.contains('dark')) {
+                setTheme('light');
+            } else {
+                setTheme('dark');
+            }
+        }
+
+        
+        themeToggleBtn.addEventListener('click', toggleTheme);
+
+       
+        document.addEventListener('DOMContentLoaded', initializeTheme);
+
+
+        async function handleFormSubmit(event) {
+            event.preventDefault(); 
+
+            const form = event.target;
+            const formMessage = document.getElementById('form-message');
+            const submitBtn = form.querySelector('.submit-btn');
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            submitBtn.textContent = 'ENVIANDO...';
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-50');
+
+            await new Promise(resolve => setTimeout(resolve, 1500));
+
+            if (name && email && message) {
+                formMessage.textContent = 'Obrigado! Sua mensagem foi enviada com sucesso.';
+                formMessage.classList.remove('text-red-500');
+                formMessage.classList.add('text-secondary');
+                form.reset(); 
+            } else {
+                formMessage.textContent = 'Erro ao enviar. Por favor, preencha todos os campos.';
+                formMessage.classList.remove('text-secondary');
+                formMessage.classList.add('text-red-500');
+            }
+
+            submitBtn.textContent = 'ENVIAR';
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('opacity-50');
+        }
+    </script>
+</body>
+</html>
